@@ -1,0 +1,22 @@
+{
+  "total_institutions": 6429,
+  "by_control": {
+    "public": 2056,
+    "private_nonprofit": 1953,
+    "for_profit": 2420
+  },
+  "with_completion": 6429,
+  "with_debt": 6429,
+  "with_earnings": 6429,
+  "with_repayment": 6429,
+  "with_red_flag": 6429,
+  "source": "DOE College Scorecard, Most Recent Cohorts (October 2025)",
+  "source_url": "https://collegescorecard.ed.gov/data/",
+  "data_freshness": "Most recent cohort data as of October 2025",
+  "notes": [
+    "Completion rates use 150% normal time (C150_4_POOLED for 4yr, C150_L4_POOLED for <4yr)",
+    "Earnings are median 6 years after entry (MD_EARN_WNE_P6)",
+    "Repayment rate is 3-year loan repayment (RPY_3YR_RT)",
+    "Red flag score 0-100: higher = worse outcomes (debt/earnings, completion, repayment, Pell targeting)"
+  ]
+}
