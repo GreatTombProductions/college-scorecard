@@ -1,0 +1,11 @@
+{
+  "name": "College Scorecard",
+  "total_schools": 6273,
+  "num_shards": 256,
+  "state_count": 59,
+  "letter_shards": 26,
+  "data_source": "U.S. Department of Education College Scorecard",
+  "data_date": "2026-06-10",
+  "data_url": "https://collegescorecard.ed.gov/data/",
+  "built": 6273
+}
